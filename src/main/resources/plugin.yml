@@ -1,0 +1,37 @@
+name: HomeGUI
+version: 1.0.0
+main: vn.heopcmc.homegui.HomeGUI
+api-version: '1.21'
+author: HeopcMC6833
+description: Plugin Sethome co GUI 1 Home Team va 10 Home ca nhan
+
+commands:
+  homes:
+    description: Mo GUI danh sach Home
+    aliases: [home, sethome]
+
+permissions:
+  homegui.team:
+    description: Quyen su dung Home Team
+    default: true
+  homegui.slot.1:
+    description: Mo khoa Home 1 (Mac dinh)
+    default: true
+  homegui.slot.2:
+    default: op
+  homegui.slot.3:
+    default: op
+  homegui.slot.4:
+    default: op
+  homegui.slot.5:
+    default: op
+  homegui.slot.6:
+    default: op
+  homegui.slot.7:
+    default: op
+  homegui.slot.8:
+    default: op
+  homegui.slot.9:
+    default: op
+  homegui.slot.10:
+    default: op
